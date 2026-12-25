@@ -61,12 +61,5 @@ public class EnemyAttack : MonoBehaviour
         }
     }
 
-    void OnDrawGizmosSelected()
-    {
-        if (attackPoint != null)
-        {
-            Gizmos.color = Color.red;
-            Gizmos.DrawWireSphere(attackPoint.position, attackRadius);
-        }
-    }
+ 
 }
